@@ -4,6 +4,28 @@ import type { ShowcaseItem } from '../types';
 
 export const showcaseItems: ShowcaseItem[] = [
   {
+    id: 'kshitij-cern-2026',
+    date: 'November 2026',
+    title: 'Kshitij Durge at Quantum Technologies for High Energy Physics 2026, CERN',
+    shortDesc: 'Our recently graduated Master student Kshitij Durge presented his findings during his thesis project as a poster presentation at “Quantum Technologies for High Energy Physics 2026” conference held at CERN, Geneva. His work motivates the use of Optimal transport metrics for realizing Quantum Generative Modeling tasks efficiently.',
+    fullDesc: (
+      <div className="space-y-4">
+        <p>
+          Our recently graduated Master student Kshitij Durge presented his findings during his thesis project as a poster presentation at &ldquo;Quantum Technologies for High Energy Physics 2026&rdquo; conference held at CERN, Geneva. His work motivates the use of Optimal transport metrics for realizing Quantum Generative Modeling tasks efficiently.
+        </p>
+      </div>
+    ),
+    images: [
+      '/images/events/kshtij_cern_1.webp',
+      '/images/events/kshtij_cern_2.webp',
+      '/images/events/kshtij_cern_3.webp',
+      '/images/events/kshtij_cern_4.webp',
+      '/images/events/kshtij_cern_5.webp',
+      '/images/events/kshtij_cern_6.webp',
+      '/images/events/kshtij_cern_7.webp'
+    ]
+  },
+  {
     id: 'open-house-2026',
     date: 'October 10, 2026',
     title: 'Open House 2026',
